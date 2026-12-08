@@ -1,6 +1,6 @@
 # Business summary and website concept
 
-**Final Web Development Project · Roll number 26120313 · 4 December 2026**
+**Final Web Development Project · Roll number 26120313 · Updated 8 December 2026**
 
 ## Business
 
@@ -44,3 +44,8 @@ AI assistance was used to research public business information, draft the concep
 ## Sources
 
 - [Cake N Create official website](https://cakencreate.in/), checked 4 December 2026.
+
+## Project links
+
+- [Live concept website](https://ayush2748.github.io/ayush-singh-final-project/)
+- [Public source repository](https://github.com/ayush2748/ayush-singh-final-project)
